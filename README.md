@@ -6,6 +6,9 @@
 [![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@ikamaaurel)
 [![GitHub followers](https://img.shields.io/github/followers/aurpur?style=for-the-badge&logo=github&label=Follow)](https://github.com/aurpur)
 [![khi-lab](https://img.shields.io/badge/khi--lab.com-12355B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://khi-lab.com)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/ikama_aurel)
+[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0003-2921-1987)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=1qwzF1QAAAAJ&hl=en)
 
 I lead software quality for ~20 projects at a large Canadian financial institution, and I research how AI can **generate, evaluate and self-repair end-to-end tests** (PhD, Polytechnique Montréal). My work focuses on making AI-assisted quality engineering *measurable*: creation time, flakiness, coverage — not impressions.
 
